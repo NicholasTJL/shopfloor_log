@@ -1,0 +1,7 @@
+{
+  "name": "WAAM Print Log",
+  "description": "Mobile-friendly shop-floor logging for Wire Arc Additive Manufacturing projects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
